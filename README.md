@@ -7,6 +7,7 @@
 [![Medium](https://img.shields.io/badge/Medium-Read-000000?style=flat&logo=medium)](https://medium.com/@jrevanth101)
 [![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat&logo=leetcode)](https://leetcode.com/RevanthKumarJ/)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat&logo=gmail)](mailto:jrevanth101@gmail.com)
+[![ExpenseTrackr on Google Play](https://img.shields.io/badge/ExpenseTrackr-Live_on_Google_Play-34A853?style=flat&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.revanthdev.expensetrackr)
 
 ---
 
@@ -18,7 +19,7 @@ Currently **SDE-1 Android at Swipe (YC S21)**, where I own end-to-end feature fl
 
 **Maintainer and Mentor (GSoC & C4GT) at Mifos Initiative**, selected for **Mifos Summer of Code 2025** ($2,500 stipend). Migrated **20+ modules** to Kotlin Multiplatform, authored **120+ pull requests (98% merge rate)**, reviewed **230+ PRs**, and mentored **10+ new open-source contributors**.
 
-Also building **[ExpenseTrackr](https://github.com/revanthkumarJ/ExpenseTrackr)** — a privacy-first, offline personal finance tracker in KMP/CMP (Android, iOS, Desktop from one codebase), currently in **Google Play closed testing**.
+Also the creator of **[ExpenseTrackr](https://play.google.com/store/apps/details?id=com.revanthdev.expensetrackr)** — a privacy-first, offline personal finance tracker built in KMP/CMP (Android, iOS, Desktop from one codebase), now **live on Google Play**.
 
 ### Key Expertise
 - 🏗️ Clean Architecture, MVVM & MVI — Multi-Module, Feature-Modular Apps
@@ -128,9 +129,12 @@ Developed **7 production-grade KMP applications** with focus on cross-platform a
 
 ## 🚀 Featured Project
 
-### 💰 [ExpenseTrackr](https://github.com/revanthkumarJ/ExpenseTrackr) — Privacy-First Offline Finance Tracker
+### 💰 [ExpenseTrackr](https://play.google.com/store/apps/details?id=com.revanthdev.expensetrackr) — Privacy-First Offline Finance Tracker
 
-**One Kotlin codebase → Android, iOS, and Desktop.** Currently in **Google Play closed testing** — public release soon.
+[![Get it on Google Play](https://img.shields.io/badge/Get_it_on-Google_Play-34A853?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.revanthdev.expensetrackr)
+[![Source Code](https://img.shields.io/badge/Source-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/revanthkumarJ/ExpenseTrackr)
+
+**One Kotlin codebase → Android, iOS, and Desktop.** Now **live on Google Play** — [download it here](https://play.google.com/store/apps/details?id=com.revanthdev.expensetrackr).
 
 - **16 Gradle modules · 18 screens · 15 ViewModels · 24 languages** with in-app language switcher (RTL supported)
 - **Offline-first & private** — all financial data stays on-device; CSV backup/restore that survives reinstalls
@@ -173,7 +177,7 @@ I write about Android engineering and Kotlin Multiplatform on [Medium](https://m
 ![Material Design](https://img.shields.io/badge/Material_Design_3-757575?style=flat&logo=materialdesign&logoColor=white)
 
 - **Android** — Production apps at Swipe, Mifos, MobileByteSensei
-- **KMP + CMP** — 7 production KMP apps, 20+ module migrations (Android → KMP), ExpenseTrackr
+- **KMP + CMP** — 7 production KMP apps, 20+ module migrations (Android → KMP), ExpenseTrackr (published on Google Play)
 - **Cross-Platform Targets** — Android, iOS, Desktop, Web
 
 ---
@@ -197,6 +201,7 @@ I write about Android engineering and Kotlin Multiplatform on [Medium](https://m
 - **Firebase** — Crashlytics (crash monitoring), Analytics (observability)
 - **Intercom** — Customer issue tracking and production debugging at Swipe
 - **CI/CD** — GitHub Actions pipelines across 7+ KMP projects, automated tester delivery via Firebase App Distribution
+- **Play Console** — End-to-end release management: signed release builds, closed testing, and production rollout
 - **Gradle** — Custom convention plugins (`build-logic`), version catalogs, R8 minification
 - **Google Maps SDK** — Integrated in Mifos banking applications
 
@@ -215,6 +220,7 @@ I write about Android engineering and Kotlin Multiplatform on [Medium](https://m
 
 ## 🏆 Achievements
 
+- 📱 **Published ExpenseTrackr on Google Play** — solo-built KMP app, shipped from first commit to production release
 - 🎓 **Qualified GATE CS 2025** — strong command of core CS fundamentals
 - ⚔️ **LeetCode Knight** — 800+ problems solved
 - 🥇 **GeeksforGeeks Institute Rank 1** — 1000+ problems solved
@@ -273,6 +279,7 @@ I'm always interested in discussing Android development, Kotlin Multiplatform, o
 <a href="https://www.linkedin.com/in/jilakararevanthkumar/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="https://medium.com/@jrevanth101"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white"/></a>
 <a href="mailto:jrevanth101@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://play.google.com/store/apps/details?id=com.revanthdev.expensetrackr"><img src="https://img.shields.io/badge/Google_Play-34A853?style=for-the-badge&logo=googleplay&logoColor=white"/></a>
 <a href="https://github.com/revanthKumarJ"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 </p>
 
