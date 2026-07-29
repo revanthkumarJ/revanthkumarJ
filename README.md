@@ -1,6 +1,6 @@
 # Revanth Kumar Jilakara
 
-**Android Engineer | Kotlin Multiplatform Developer | Open Source Mentor, Maintainer & Contributor**
+**Android Engineer | Kotlin · Jetpack Compose · Kotlin Multiplatform | Mobile Maintainer @ Mifos Initiative**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-A78BFA?style=flat&logo=vercel&logoColor=white)](https://revanthkumarjportfolio.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat&logo=linkedin)](https://www.linkedin.com/in/jilakararevanthkumar/)
@@ -13,136 +13,139 @@
 
 ## 👨‍💻 About Me
 
-Android Developer with **1.7 years of production experience** (0.2 years full-time + 1.5 years internships) across **10+ mobile applications** spanning **4 companies** (Swipe, Mifos, TLDE Technologies, MobileByteSensei), specializing in **Kotlin, Jetpack Compose, and Kotlin Multiplatform (KMP)** for Android, iOS, Desktop, and Web.
+Android engineer working on software businesses depend on: a GST billing platform used by **5L+ Indian businesses** at **Swipe (YC S21)**, and open-source banking apps at the **Mifos Initiative**, where I'm mobile maintainer. Most of the work is legacy modernization — turning code that's hard to change into code a team can build on.
 
-Currently **SDE-1 Android at Swipe (YC S21)**, where I own end-to-end feature flows — settings, products, expenses, and indirect income — after modernizing **15 production flows comprising 70+ screens** by migrating legacy XML UI to Jetpack Compose, implementing a scalable multi-module MVI architecture, and introducing Gradle convention plugins that reduced build script duplication by **80%**. Resolved **50+ production crashes** and UI defects using Firebase Crashlytics and Intercom.
+At **Swipe**, I own the settings, products, expenses, and indirect-income features end to end — UI, domain, data, and network. I've migrated **16 feature modules and 100+ screens** from legacy XML to Jetpack Compose, replacing fragment-held state with a multi-module MVI architecture, and introduced Gradle convention plugins that cut build-script duplication by **80%**. I took over an unattended Crashlytics backlog and resolved **50+ production crashes**; the app maintains **99.8% crash-free sessions**. Converted from intern to full-time SDE 1 in six months.
 
-**Maintainer and Mentor (GSoC & C4GT) at Mifos Initiative**, selected for **Mifos Summer of Code 2025** ($2,500 stipend). Migrated **20+ modules** to Kotlin Multiplatform, authored **120+ pull requests (98% merge rate)**, reviewed **230+ PRs**, and mentored **10+ new open-source contributors**.
+At the **Mifos Initiative**, I'm a mobile maintainer — I review, approve, and merge contributions across open-source banking apps used by financial institutions in developing markets. I proposed and built the `core:ui` module for the Mifos Android Client, now the foundation for all UI in the application. I've authored **111 merged pull requests** across 3 production repositories, migrated **20+ modules** to Kotlin Multiplatform, modernized **150+ screens**, and reviewed **290+ contributor pull requests**.
 
-Also the creator of **[ExpenseTrackr](https://play.google.com/store/apps/details?id=com.revanthdev.expensetrackr)** — a privacy-first, offline personal finance tracker built in KMP/CMP (Android, iOS, Desktop from one codebase), now **live on Google Play**.
+Reviewing 290+ open-source PRs taught me more than writing them did. I think about consistency, migration paths, and what a codebase looks like a year from now — not just whether the feature ships.
+
+Also the creator of **[ExpenseTrackr](https://play.google.com/store/apps/details?id=com.revanthdev.expensetrackr)** — an offline-first personal finance tracker built in KMP/CMP (Android, iOS, Desktop from one codebase), **live on Google Play**.
 
 ### Key Expertise
-- 🏗️ Clean Architecture, MVVM & MVI — Multi-Module, Feature-Modular Apps
+- 🏗️ Clean Architecture, MVI & MVVM — multi-module, feature-modular apps
+- 📱 Modern Android — Jetpack Compose, Material Design 3, type-safe navigation
 - 🚀 Kotlin Multiplatform (KMP) & Compose Multiplatform (CMP)
-- 📱 Modern Android Development — Jetpack Compose, Material Design 3, Type-Safe Navigation
-- 🔄 Dependency Injection — Koin & Hilt
-- 🔥 Production Debugging — Firebase Crashlytics, Analytics & Intercom
-- 🧪 CI/CD Pipelines & Cross-Platform Delivery
-- 👥 Technical Leadership — Open Source Mentorship (C4GT & GSoC), PR Reviews
+- 🔄 Dependency Injection — Hilt (Android), Koin (KMP)
+- 🔥 Production debugging — Firebase Crashlytics, Analytics, Intercom
+- 📦 Release management — Google Play Console, staged rollouts, closed testing
+- 👥 Code review at scale — 290+ open-source PRs reviewed
 
 ---
 
 ## 💼 Professional Experience
 
-### 💼 SDE 1 - Android | Swipe (YC S21)
+### 💼 Swipe (YC S21) — Hyderabad, India
 
 **Role Progression:**
- **SDE 1 - Android** — June 2026 – Present
- **Android Developer Intern** — Dec 2025 – June 2026
+**SDE 1, Android** *(Full-time)* — June 2026 – Present
+**Android Developer** *(Internship)* — Dec 2025 – May 2026
 
-**Hyderabad, India**
-
-- Own the **settings, products, expenses, and indirect-income flows end to end** — list, create, and edit — plus notifications, thermal prints, and PDF generation in a billing app used by thousands of businesses.
-- Modernized **15 production flows across 70+ screens** by migrating legacy XML UI to
-  **Jetpack Compose**, redesigning UX, upgrading backend API integrations, and implementing
-  scalable **multi-module MVI architecture**.
+- Own the **settings, products, expenses, and indirect-income features end to end** — UI,
+  domain, data, and network — in a GST billing app used by **5L+ Indian businesses**.
+  Also maintain notifications, thermal printing, and PDF generation flows.
+- Migrated **16 feature modules and 100+ screens** from legacy XML to **Jetpack Compose**,
+  replacing fragment-held state with a multi-module **MVI** architecture — migrated flows
+  now survive configuration changes that previously lost user data.
 - Introduced **Gradle convention plugins** via a `build-logic` module, centralizing build
-  configuration across modules and reducing build script duplication by **80%**.
-- Refactored features from a monolithic app module into independent feature modules using
-  **Kotlin, Coroutines, Flow, Hilt, Retrofit, and Room** — improving scalability and
-  long-term maintainability.
-- Investigated and resolved **50+ production crashes**, UI defects, and customer-reported
-  issues using **Firebase Crashlytics and Intercom**, improving application reliability and
-  smoother business operations.
+  configuration and reducing build-script duplication by **80%**; new feature modules now
+  start with almost no build setup.
+- Refactored features out of a monolithic app module into independent feature modules using
+  **Kotlin, Coroutines, Flow, Hilt, Retrofit, and Room**.
+- Took over an unattended Crashlytics backlog and resolved **50+ production crashes** and
+  customer-reported defects; new reports now ship fixed within roughly 48 hours on a weekly
+  release train. App maintains **99.8% crash-free sessions**.
+- Own Play Store releases through **Google Play Console** — versioning, staged rollouts,
+  and release tracking.
 
 **Tech Stack:**
 Kotlin • Jetpack Compose • MVI • Clean Architecture • Multi-Module • Gradle Convention Plugins •
-Hilt • Retrofit • Room • Coroutines • Flow
+Hilt • Retrofit • Room • Coroutines • Flow • Firebase Crashlytics
 
 ---
 
-### 🌐 Open Source Mobile Developer → Mentor | **Mifos Initiative**
-*Nov 2024 – Present | Remote*
+### 🌐 Mobile Maintainer & Mentor | **Mifos Initiative**
+*Nov 2024 – Present | Remote (Part-time)*
 
 **Role Progression:**
-👨‍🏫 **Mentor (GSoC & C4GT)** — Mar 2026 – Present
-💻 **Open Source Mobile Developer** — Nov 2024 – Present
+👨‍🏫 **Mobile Maintainer & Mentor** — Mar 2026 – Present
 🎓 **Mifos Summer of Code 2025** — Jun 2025 – Sep 2025
+💻 **Open Source Mobile Developer** — Nov 2024 – Present
 
 #### Impact & Achievements
-- **Authored 120+ PRs** across **5 production repositories** with 98% merge rate,
-  contributing to financial inclusion platforms serving developing markets
-- **Migrated 20+ modules** from Android-native to Kotlin Multiplatform, enabling
-  shared codebases across **Android, iOS, desktop, and web**
-- **Reviewed 230+ pull requests**, enforcing Clean Architecture and type-safe navigation
-  — functioning as technical lead on architectural consistency across the org's mobile stack
-- Led UI modernization across **100+ screens** in Android Client and Mifos Mobile,
-  including an architectural migration from **MVVM to MVI** improving state management
-  and scalability
-- Selected for **Mifos Summer of Code 2025** — competitive 4-month global open-source
-  program with **$2,500 stipend**
-- Conducting interviews for **GSoC and Code4GovTech (C4GT)**, running standups, and
-  guiding **10+ new contributors** through onboarding and open-source contributions
+- **Proposed and built the `core:ui` module** for the Mifos Android Client — a shared
+  design-token system and Compose UI components, now the foundation for all UI in the
+  application, with contributors adding shared components to it.
+- Maintainer for the Mifos **Kotlin Multiplatform** mobile stack — review, approve, and
+  merge contributions across open-source banking applications used by financial institutions
+  in developing markets. Run team standups and cover maintainer duties when the engineering
+  manager is unavailable.
+- **Reviewed 290+ contributor pull requests**, enforcing Clean Architecture, MVI correctness,
+  and type-safe navigation across the organisation's mobile stack.
+- **Authored 111 merged pull requests** across 3 production repositories, migrating
+  **20+ modules** from Android-native to Kotlin Multiplatform — enabling shared codebases
+  across Android, iOS, and desktop.
+- Modernized **150+ screens** across three applications and drove the architectural migration
+  from **MVVM to MVI**, improving state management and scalability.
+- Mentor **GSoC** and **Code4GovTech** contributors — guided 10+ through onboarding and their
+  first merged contributions.
+- Selected for **Mifos Summer of Code 2025** — competitive global open-source program with a
+  **$2,500 stipend**.
 
 #### Key Contributions by Repository
 
 **🏦 [Android Client](https://github.com/openMF/android-client/pulls?q=is%3Amerged+is%3Apr+author%3ArevanthkumarJ+)** — Field Officer Banking Application
-- 50+ merged PRs implementing critical features, bug fixes, and UX improvements
-- Redesigned core banking workflows and led MVVM → MVI architectural migration
+- 50+ merged PRs implementing features, KMP/CMP migration, and UX improvements
+- Proposed and built the `core:ui` module; migrated navigation to type-safe navigation
 
 **📱 [Mifos Mobile](https://github.com/openMF/mifos-mobile/pulls?q=is%3Amerged+is%3Apr+author%3ArevanthkumarJ+)** — Customer Banking App
-- 45+ merged PRs focused on KMP migration and architectural improvements
-- Implemented type-safe navigation and contributed to MVVM → MVI migration
+- 39+ merged PRs focused on KMP migration and architectural improvements
+- Implemented new UIs for transactions, charges, beneficiaries, and settings from Figma
 
 **💳 [Mifos Pay](https://github.com/openMF/mobile-wallet/pulls?q=is%3Amerged+is%3Apr+author%3ArevanthkumarJ+)** — Mobile Wallet Application
-- 10+ merged PRs improving wallet functionality and performance
+- 10+ merged PRs migrating to the Self API and refactoring the send-money flow
+
+> 🔗 **[All merged PRs across openMF »](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3ArevanthKumarJ+org%3AopenMF+)** · **[All PRs reviewed »](https://github.com/pulls?q=is%3Apr+reviewed-by%3ArevanthKumarJ+org%3AopenMF+)** *(live, auto-updating)*
 
 **Tech Stack:**
 Kotlin • KMP • CMP • Jetpack Compose • MVI • MVVM • Clean Architecture •
-Coroutines • Room • Ktor • Koin • Material Design 3 • Google Maps SDK
+Coroutines • Room • Ktor / Ktorfit • Koin • Material Design 3
 
 ---
 
-### 📱 Mobile Development Intern | **MobileByteSensei**
-*Apr 2025 – Nov 2025 | Remote*
+### 📱 Mobile Development Intern (KMP) | **MobileByteSensei**
+*May 2025 – Nov 2025 | Remote*
 
-Developed **7 production-grade KMP applications** with focus on cross-platform architecture and user experience.
+- Built and shipped **3 Kotlin Multiplatform applications to the Play Store** out of 7
+  developed, one crossing **10K+ installs**.
+- Implemented scoped file management with platform-specific Android permissions across
+  API levels.
+- Integrated **Firebase Analytics** and resolved critical Crashlytics-reported production
+  crashes.
+- Built reusable UI components using Jetpack Compose and Material Design 3, reused across
+  concurrent projects.
 
-#### Notable Achievements
-- Implemented file management system with proper Android permissions handling
-- Integrated Firebase Analytics and resolved critical Crashlytics issues
-- Built reusable UI components using Jetpack Compose and Material Design 3
-
-**Tech Stack:** Kotlin • KMP • CMP • Jetpack Compose • Firebase • CI/CD • Material Design
-
----
-
-### 🛠️ Software Development Intern | **TLDE Technologies**
-*Nov 2025 – Dec 2025 | Remote*
-
-- Built onboarding experiences for a Kotlin Multiplatform application using
-  **Compose Multiplatform and Lottie animations**.
-
-**Tech Stack:** Kotlin • KMP • CMP • Lottie
+**Tech Stack:** Kotlin • KMP • CMP • Jetpack Compose • Firebase • WorkManager • Material Design 3
 
 ---
 
 ## 🚀 Featured Project
 
-### 💰 [ExpenseTrackr](https://play.google.com/store/apps/details?id=com.revanthdev.expensetrackr) — Privacy-First Offline Finance Tracker
+### 💰 [ExpenseTrackr](https://play.google.com/store/apps/details?id=com.revanthdev.expensetrackr) — Offline-First Personal Finance Tracker
 
 [![Get it on Google Play](https://img.shields.io/badge/Get_it_on-Google_Play-34A853?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.revanthdev.expensetrackr)
 [![Source Code](https://img.shields.io/badge/Source-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/revanthkumarJ/ExpenseTrackr)
 
-**One Kotlin codebase → Android, iOS, and Desktop.** Now **live on Google Play** — [download it here](https://play.google.com/store/apps/details?id=com.revanthdev.expensetrackr).
+**One Kotlin codebase → Android, iOS, and Desktop.** Solo-built and shipped from first commit to production release — including Play Console setup, app signing, store listing, closed testing, and staged rollout.
 
-- **16 Gradle modules · 18 screens · 15 ViewModels · 24 languages** with in-app language switcher (RTL supported)
+- **16 Gradle modules · 18 screens · 24 languages** with in-app language switcher (RTL supported)
 - **Offline-first & private** — all financial data stays on-device; CSV backup/restore that survives reinstalls
 - **Clean MVI architecture** with custom Gradle convention plugins, Koin DI, Room (KMP), DataStore
-- **App lock** — 6-digit PIN (SHA-256 hashed) + biometric unlock; **Material 3** with dynamic color
+- **App lock** — 6-digit PIN (SHA-256 hashed) + biometric unlock; **Material 3** with dynamic colour
 - Interactive analytics — donut charts, spent-vs-saved, budgets with pre-overspend warnings
 
-**Tech Stack:** Kotlin Multiplatform • Compose Multiplatform • Clean MVI • Room (KMP) • Koin • Material 3 • Firebase
+**Tech Stack:** Kotlin Multiplatform • Compose Multiplatform • Clean MVI • Room (KMP) • Koin • Material 3 • Firebase • GitHub Actions
 
 ---
 
@@ -165,7 +168,7 @@ I write about Android engineering and Kotlin Multiplatform on [Medium](https://m
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
 
 > **Primary:** Kotlin — all production Android & KMP development
-> **Supporting:** Java (DSA & competitive programming), SQL (Room/SQLDelight queries)
+> **Supporting:** Java (DSA & competitive programming), SQL (Room queries)
 
 ---
 
@@ -176,18 +179,18 @@ I write about Android engineering and Kotlin Multiplatform on [Medium](https://m
 ![CMP](https://img.shields.io/badge/Compose_Multiplatform-4285F4?style=flat&logo=jetpackcompose&logoColor=white)
 ![Material Design](https://img.shields.io/badge/Material_Design_3-757575?style=flat&logo=materialdesign&logoColor=white)
 
-- **Android** — Production apps at Swipe, Mifos, MobileByteSensei
-- **KMP + CMP** — 7 production KMP apps, 20+ module migrations (Android → KMP), ExpenseTrackr (published on Google Play)
-- **Cross-Platform Targets** — Android, iOS, Desktop, Web
+- **Android** — production apps at Swipe, Mifos, and MobileByteSensei
+- **KMP + CMP** — 20+ module migrations (Android → KMP), 7 KMP apps, ExpenseTrackr on Google Play
+- **Cross-platform targets** — Android, iOS, Desktop
 
 ---
 
 ### Architecture & Patterns
-- **MVI & MVVM** — Led MVVM → MVI migration across 100+ screens at Mifos
-- **Clean Architecture** — Feature-modular, multi-module project structure
+- **MVI & MVVM** — drove MVVM → MVI migration across 150+ screens at Mifos
+- **Clean Architecture** — feature-modular, multi-module project structure
 - **Dependency Injection** — Hilt (Android), Koin (KMP)
 - **Type-Safe Navigation** — Compose Navigation, implemented across banking apps
-- **SOLID Principles** — Repository Pattern, Design Patterns
+- **SOLID Principles** — Repository Pattern, design patterns
 
 ---
 
@@ -198,40 +201,39 @@ I write about Android engineering and Kotlin Multiplatform on [Medium](https://m
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
 
-- **Firebase** — Crashlytics (crash monitoring), Analytics (observability)
-- **Intercom** — Customer issue tracking and production debugging at Swipe
-- **CI/CD** — GitHub Actions pipelines across 7+ KMP projects, automated tester delivery via Firebase App Distribution
-- **Play Console** — End-to-end release management: signed release builds, closed testing, and production rollout
-- **Gradle** — Custom convention plugins (`build-logic`), version catalogs, R8 minification
-- **Google Maps SDK** — Integrated in Mifos banking applications
+- **Firebase** — Crashlytics (crash monitoring), Analytics (observability), App Distribution
+- **Intercom** — customer issue tracking and production debugging at Swipe
+- **GitHub Actions** — CI workflow with automated tester delivery via Firebase App Distribution (ExpenseTrackr)
+- **Play Console** — end-to-end release management: signed release builds, closed testing, staged rollout
+- **Gradle** — custom convention plugins (`build-logic`), version catalogs, R8 minification
 
 ---
 
 ### Libraries & Frameworks
 - **Networking:** Ktor / Ktorfit (KMP), Retrofit, OkHttp
-- **Database:** Room (Android & KMP), SQLDelight (KMP), DataStore
+- **Database:** Room (Android & KMP), DataStore
 - **Async:** Coroutines, Flow — used across all production projects
 - **Background Work:** WorkManager
-- **UI:** Compose, Material Design 3, Coil, Lottie, Accompanist
+- **UI:** Compose, Material Design 3, Coil, Lottie
 - **Serialization:** kotlinx.serialization, kotlinx.datetime
-- **Testing:** JUnit, Mockito, Espresso
 
 ---
 
 ## 🏆 Achievements
 
-- 📱 **Published ExpenseTrackr on Google Play** — solo-built KMP app, shipped from first commit to production release
-- 🎓 **Qualified GATE CS 2025** — strong command of core CS fundamentals
+- 📱 **Published ExpenseTrackr on Google Play** — solo-built KMP app, first commit to production release
+- 🎓 **Selected for Mifos Summer of Code 2025** — competitive global open-source program, $2,500 stipend
 - ⚔️ **LeetCode Knight** — 800+ problems solved
 - 🥇 **GeeksforGeeks Institute Rank 1** — 1000+ problems solved
-- ⭐ **CodeChef 3★** and **HackerRank 5★** (Problem Solving)
-- 🎓 **B.Tech in CSE** — RGUKT RK Valley (CGPA: 9.0/10)
+- ⭐ **CodeChef 3★**
+- 🎓 **Qualified GATE CS 2025**
+- 🎓 **B.Tech in CSE** — RGUKT RK Valley (CGPA: 8.9/10)
 
 ---
 
 ## 💬 What People Say
 
-> *"I highly recommend Jilakara Revanth Kumar as a Kotlin Multiplatform Developer who consistently delivers high-quality, scalable solutions. Revanth brings strong expertise in Kotlin Multiplatform development, with a deep understanding of building efficient, cross-platform architectures. His approach to system design and architecture is thoughtful, well-structured, and aligned with best practices, ensuring maintainable and future-ready codebases. One of his standout strengths is his debugging ability, he has a sharp eye for identifying complex issues and resolving them with clarity and precision. He approaches challenges methodically and remains solution-oriented, even in high-pressure situations.Beyond his technical skills, Revanth is reliable, proactive, and a great collaborator, making him a valuable asset to any development team. I strongly recommend him for any role requiring expertise in Kotlin Multiplatform and robust software architecture."*
+> *"I highly recommend Jilakara Revanth Kumar as a Kotlin Multiplatform Developer who consistently delivers high-quality, scalable solutions. Revanth brings strong expertise in Kotlin Multiplatform development, with a deep understanding of building efficient, cross-platform architectures. His approach to system design and architecture is thoughtful, well-structured, and aligned with best practices, ensuring maintainable and future-ready codebases. One of his standout strengths is his debugging ability, he has a sharp eye for identifying complex issues and resolving them with clarity and precision. He approaches challenges methodically and remains solution-oriented, even in high-pressure situations. Beyond his technical skills, Revanth is reliable, proactive, and a great collaborator, making him a valuable asset to any development team. I strongly recommend him for any role requiring expertise in Kotlin Multiplatform and robust software architecture."*
 >
 > — **Rajan Maurya**, Engineering Manager | Kotlin Multiplatform Expert · [LinkedIn Recommendation](https://www.linkedin.com/in/jilakararevanthkumar/details/recommendations/)
 
@@ -255,7 +257,7 @@ I write about Android engineering and Kotlin Multiplatform on [Medium](https://m
 
 ## 🎯 Competitive Programming
 
-Consistent problem solver across multiple platforms with focus on data structures and algorithms:
+Consistent problem solver across multiple platforms with a focus on data structures and algorithms:
 
 <img width="700" alt="Competitive programming profiles" src="https://github.com/user-attachments/assets/99632406-16f7-4962-bf62-167818eab7af" />
 
@@ -263,7 +265,6 @@ Consistent problem solver across multiple platforms with focus on data structure
 <a href="https://leetcode.com/RevanthKumarJ/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/></a>
 <a href="https://auth.geeksforgeeks.org/user/jrevanth/"><img src="https://img.shields.io/badge/GeeksforGeeks-298D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/></a>
 <a href="https://www.codechef.com/users/revanthkumarj1"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/></a>
-<a href="https://www.hackerrank.com/jrevanth101"><img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white"/></a>
 <a href="https://www.naukri.com/code360/profile/revanthKumarJ"><img src="https://img.shields.io/badge/Coding_Ninjas-DD6620?style=for-the-badge&logo=codingninjas&logoColor=white"/></a>
 </p>
 
