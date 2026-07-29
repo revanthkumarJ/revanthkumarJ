@@ -39,7 +39,9 @@ Also the creator of **[ExpenseTrackr](https://play.google.com/store/apps/details
 ### 💼 Swipe (YC S21) — Hyderabad, India
 
 **Role Progression:**
+
 **SDE 1, Android** *(Full-time)* — June 2026 – Present
+
 **Android Developer** *(Internship)* — Dec 2025 – May 2026
 
 - Own the **settings, products, expenses, and indirect-income features end to end** — UI,
@@ -69,8 +71,11 @@ Hilt • Retrofit • Room • Coroutines • Flow • Firebase Crashlytics
 *Nov 2024 – Present | Remote (Part-time)*
 
 **Role Progression:**
+
 👨‍🏫 **Mobile Maintainer & Mentor** — Mar 2026 – Present
+
 🎓 **Mifos Summer of Code 2025** — Jun 2025 – Sep 2025
+
 💻 **Open Source Mobile Developer** — Nov 2024 – Present
 
 #### Impact & Achievements
