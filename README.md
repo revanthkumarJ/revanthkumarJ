@@ -19,7 +19,7 @@ At **Swipe**, I own the settings, products, expenses, and indirect-income featur
 
 At the **Mifos Initiative**, I'm a mobile maintainer — I review, approve, and merge contributions across open-source banking apps used by financial institutions in developing markets. I proposed and built the `core:ui` module for the Mifos Android Client, now the foundation for all UI in the application. I've authored **111 merged pull requests** across 3 production repositories, migrated **20+ modules** to Kotlin Multiplatform, modernized **150+ screens**, and reviewed **300+ contributor pull requests**.
 
-Reviewing 290+ open-source PRs taught me more than writing them did. I think about consistency, migration paths, and what a codebase looks like a year from now — not just whether the feature ships.
+Reviewing 300+ open-source PRs taught me more than writing them did. I think about consistency, migration paths, and what a codebase looks like a year from now — not just whether the feature ships.
 
 Also the creator of **[ExpenseTrackr](https://play.google.com/store/apps/details?id=com.revanthdev.expensetrackr)** — an offline-first personal finance tracker built in KMP/CMP (Android, iOS, Desktop from one codebase), **live on Google Play**.
 
