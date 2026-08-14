@@ -17,7 +17,7 @@ Android engineer working on software businesses depend on: a GST billing platfor
 
 At **Swipe**, I own the settings, products, expenses, and indirect-income features end to end — UI, domain, data, and network. I've migrated **16 feature modules and 100+ screens** from legacy XML to Jetpack Compose, replacing fragment-held state with a multi-module MVI architecture, and introduced Gradle convention plugins that cut build-script duplication by **80%**. I took over an unattended Crashlytics backlog and resolved **50+ production crashes**; the app maintains **99.8% crash-free sessions**. Converted from intern to full-time SDE 1 in six months.
 
-At the **Mifos Initiative**, I'm a mobile maintainer — I review, approve, and merge contributions across open-source banking apps used by financial institutions in developing markets. I proposed and built the `core:ui` module for the Mifos Android Client, now the foundation for all UI in the application. I've authored **111 merged pull requests** across 3 production repositories, migrated **20+ modules** to Kotlin Multiplatform, modernized **150+ screens**, and reviewed **290+ contributor pull requests**.
+At the **Mifos Initiative**, I'm a mobile maintainer — I review, approve, and merge contributions across open-source banking apps used by financial institutions in developing markets. I proposed and built the `core:ui` module for the Mifos Android Client, now the foundation for all UI in the application. I've authored **111 merged pull requests** across 3 production repositories, migrated **20+ modules** to Kotlin Multiplatform, modernized **150+ screens**, and reviewed **300+ contributor pull requests**.
 
 Reviewing 290+ open-source PRs taught me more than writing them did. I think about consistency, migration paths, and what a codebase looks like a year from now — not just whether the feature ships.
 
@@ -30,7 +30,7 @@ Also the creator of **[ExpenseTrackr](https://play.google.com/store/apps/details
 - 🔄 Dependency Injection — Hilt (Android), Koin (KMP)
 - 🔥 Production debugging — Firebase Crashlytics, Analytics, Intercom
 - 📦 Release management — Google Play Console, staged rollouts, closed testing
-- 👥 Code review at scale — 290+ open-source PRs reviewed
+- 👥 Code review at scale — 300+ open-source PRs reviewed
 
 ---
 
@@ -86,7 +86,7 @@ Hilt • Retrofit • Room • Coroutines • Flow • Firebase Crashlytics
   merge contributions across open-source banking applications used by financial institutions
   in developing markets. Run team standups and cover maintainer duties when the engineering
   manager is unavailable.
-- **Reviewed 290+ contributor pull requests**, enforcing Clean Architecture, MVI correctness,
+- **Reviewed 300+ contributor pull requests**, enforcing Clean Architecture, MVI correctness,
   and type-safe navigation across the organisation's mobile stack.
 - **Authored 111 merged pull requests** across 3 production repositories, migrating
   **20+ modules** from Android-native to Kotlin Multiplatform — enabling shared codebases
