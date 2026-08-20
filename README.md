@@ -1,6 +1,6 @@
 # Revanth Kumar Jilakara
 
-**Android Engineer | Kotlin · Jetpack Compose · Kotlin Multiplatform | Mobile Maintainer @ Mifos Initiative**
+**Android Engineer @ Swipe | Kotlin · Jetpack Compose · Kotlin Multiplatform | Open Source Mobile Maintainer @ Mifos Initiative**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-A78BFA?style=flat&logo=vercel&logoColor=white)](https://revanthkumarjportfolio.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat&logo=linkedin)](https://www.linkedin.com/in/jilakararevanthkumar/)
