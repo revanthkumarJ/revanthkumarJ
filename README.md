@@ -50,6 +50,9 @@ Also the creator of **[ExpenseTrackr](https://play.google.com/store/apps/details
 - Migrated **16 feature modules and 100+ screens** from legacy XML to **Jetpack Compose**,
   replacing fragment-held state with a multi-module **MVI** architecture — migrated flows
   now survive configuration changes that previously lost user data.
+- Beyond migrations, shipped **20+ new features** — AI-assisted expense & document tooling,
+  online-store management, e-invoicing & e-way bills, product-level discounts, continuous
+  barcode scanning, and paid-plan gating.
 - Introduced **Gradle convention plugins** via a `build-logic` module, centralizing build
   configuration and reducing build-script duplication by **80%**; new feature modules now
   start with almost no build setup.
@@ -149,8 +152,9 @@ Coroutines • Room • Ktor / Ktorfit • Koin • Material Design 3
 - **Clean MVI architecture** with custom Gradle convention plugins, Koin DI, Room (KMP), DataStore
 - **App lock** — 6-digit PIN (SHA-256 hashed) + biometric unlock; **Material 3** with dynamic colour
 - Interactive analytics — donut charts, spent-vs-saved, budgets with pre-overspend warnings
+- **Monetized with Google AdMob** — integrated the Google Mobile Ads SDK end to end
 
-**Tech Stack:** Kotlin Multiplatform • Compose Multiplatform • Clean MVI • Room (KMP) • Koin • Material 3 • Firebase • GitHub Actions
+**Tech Stack:** Kotlin Multiplatform • Compose Multiplatform • Clean MVI • Room (KMP) • Koin • Material 3 • Firebase • Google AdMob • GitHub Actions
 
 ---
 
@@ -158,10 +162,11 @@ Coroutines • Room • Ktor / Ktorfit • Koin • Material Design 3
 
 I write about Android engineering and Kotlin Multiplatform on [Medium](https://medium.com/@jrevanth101):
 
+- **[Vibe Coders Paste Files Into ChatGPT. Senior Developers Write Three Files Instead.](https://medium.com/@jrevanth101/vibe-coders-paste-files-into-chatgpt-senior-developers-write-three-files-instead-ee0a8ff974b0)**
+- **[From Jetpack Compose App to Play Store: Complete Guide (Signing → Testing → Release)](https://medium.com/@jrevanth101/from-jetpack-compose-app-to-play-store-complete-guide-signing-testing-release-a4a92a6dd3b0)**
 - **[Ship Your Android App to Testers Automatically: A Complete GitHub Actions + Firebase App Distribution Guide](https://medium.com/@jrevanth101/ship-your-android-app-to-testers-automatically-a-complete-github-actions-firebase-app-02def952a492)**
 - **[How I Shrunk Every Feature Module's build.gradle from 60+ Lines to 12 Lines](https://medium.com/@jrevanth101/how-i-shrunk-every-feature-modules-build-gradle-to-12-lines-c6341a73921f)**
 - **[Reducing Boilerplate in Jetpack Compose MVI: The Template I Use for Every Screen](https://medium.com/@jrevanth101/reducing-boilerplate-in-jetpack-compose-mvi-the-template-i-use-for-every-screen-396fa55cc17d)**
-- **[Building a Comma-Separated Decimal Input in Jetpack Compose](https://medium.com/@jrevanth101/building-a-comma-separated-decimal-input-in-jetpack-compose-bbcf82813e9c)**
 
 ---
 
