@@ -254,13 +254,13 @@ I write about Android engineering and Kotlin Multiplatform on [Medium](https://m
 
 <div align="center">
 
-![](https://github-readme-stats.shion.dev/api?username=revanthkumarJ&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://github-readme-stats.shion.dev/api?username=revanthKumarJ&theme=dark&hide_border=false&include_all_commits=false&count_private=false&show_icons=true&show=reviews,prs_merged,prs_merged_percentage)<br/>
 
-![](https://streak-stats.demolab.com/?user=revanthkumarJ&theme=dark&hide_border=false)<br/>
+![](https://streak-stats.demolab.com/?user=revanthKumarJ&theme=dark&hide_border=false)<br/>
 
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=revanthkumarJ&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=revanthKumarJ&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=revanthkumarJ&bg_color=1a1b27&color=58a6ff&line=58a6ff&point=f0f6fc&area=true&hide_border=true)](https://github.com/revanthKumarJ)
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=revanthKumarJ&bg_color=1a1b27&color=58a6ff&line=58a6ff&point=f0f6fc&area=true&hide_border=true)](https://github.com/revanthKumarJ)
 
 </div>
 
