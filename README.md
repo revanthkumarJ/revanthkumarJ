@@ -254,7 +254,7 @@ I write about Android engineering and Kotlin Multiplatform on [Medium](https://m
 
 <div align="center">
 
-![](https://github-readme-stats.shion.dev/api?username=revanthKumarJ&theme=dark&hide_border=false&include_all_commits=false&count_private=false&show_icons=true&show=reviews,prs_merged,prs_merged_percentage)<br/>
+![](https://github-readme-stats.shion.dev/api?username=revanthKumarJ&theme=dark&hide_border=false&include_all_commits=true&count_private=true&show_icons=true&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage)<br/>
 
 ![](https://streak-stats.demolab.com/?user=revanthKumarJ&theme=dark&hide_border=false)<br/>
 
