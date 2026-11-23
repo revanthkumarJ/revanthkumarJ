@@ -148,8 +148,8 @@ Solo-built and shipped from first commit to production release — architecture,
 
 | App | What it is | Installs | Rating |
 |---|---|---|---|
-| 📥 **[Status Saver](https://play.google.com/store/apps/details?id=com.revanthapps.statussavernoads)** | Save WhatsApp statuses with a built-in gallery — no ads, media stays on device, 25 languages | 500+ | ★ 4.3 |
-| 🎵 **[Pocket Tunes](https://play.google.com/store/apps/details?id=com.revanthapps.pocketunes)** | Fully offline music player with playlists and a waveform ringtone trimmer — 17 modules, 18 languages | 300+ | ★ 5.0 |
+| 📥 **[Status Saver](https://play.google.com/store/apps/details?id=com.revanthapps.statussavernoads)** | Save WhatsApp statuses with a built-in gallery — no ads, media stays on device, 25 languages | 1100+ | ★ 4.5 |
+| 🎵 **[Pocket Tunes](https://play.google.com/store/apps/details?id=com.revanthapps.pocketunes)** | Fully offline music player with playlists and a waveform ringtone trimmer — 17 modules, 18 languages | 350+ | ★ 5.0 |
 | 💰 **[ExpenseTrackr](https://play.google.com/store/apps/details?id=com.revanthdev.expensetrackr)** | Offline-first personal finance tracker — KMP/CMP for Android, iOS and Desktop | 70+ | — |
 | ⚔️ **[Dev Clash](https://play.google.com/store/apps/details?id=com.revanthdev.devclash)** | Compare two developers on GitHub, LeetCode and Codeforces data — KMP, Android + iOS | 10+ | — |
 
