@@ -16,13 +16,13 @@
 
 Android engineer working on software businesses depend on: a GST billing platform used by **5L+ Indian businesses** at **Swipe (YC S21)**, and open-source banking apps at the **Mifos Initiative**, where I'm mobile maintainer. Most of the work is legacy modernization — turning code that's hard to change into code a team can build on.
 
-At **Swipe**, I own the settings, products, expenses, and indirect-income features end to end — UI, domain, data, and network. I've rebuilt **28 feature flows** from legacy XML in Jetpack Compose and then deleted **16 legacy flows and feature flags** behind them, and introduced Gradle convention plugins that cut per-module build boilerplate by **~80%**. I own the Crashlytics fatal-crash backlog: **24 production crashes resolved**, cutting the crash rate **~60%** on the latest release — crash-free sessions **99.84% → 99.94%** and crash-free users **99.56% → 99.84%**. Converted from intern to full-time SDE 1 in six months.
+At **Swipe**, I own the settings, products, expenses, and indirect-income features end to end — UI, domain, data, and network. I've rebuilt **29 feature flows** from legacy XML in Jetpack Compose and then deleted **17 legacy flows and feature flags** behind them, and introduced Gradle convention plugins that cut per-module build boilerplate by **~80%**. I own the Crashlytics fatal-crash backlog: **31 production crashes resolved**, cutting the crash rate **~80%** on the latest releases — crash-free sessions **99.84% → 99.97%** and crash-free users **99.55% → 99.88%**. Converted from intern to full-time SDE 1 in six months.
 
 At the **Mifos Initiative**, I'm a mobile maintainer — I review, approve, and merge contributions across open-source banking apps used by financial institutions in developing markets. I proposed and built the `core:ui` module for the Mifos Android Client, now the foundation for all UI in the application. I've merged **120+ pull requests at a 98% merge rate** across 5 production repositories, migrated **20+ modules** to Kotlin Multiplatform, modernized **150+ screens**, and reviewed **365+ contributor pull requests**.
 
 Reviewing 365+ open-source PRs taught me more than writing them did. I think about consistency, migration paths, and what a codebase looks like a year from now — not just whether the feature ships.
 
-I've also shipped **4 personal apps to Google Play** end to end — architecture, CI, release and store listing — with **850+ installs** between them. Highlights: **[Status Saver](https://play.google.com/store/apps/details?id=com.revanthapps.statussavernoads)** (500+ installs, ★ 4.3) and **[Pocket Tunes](https://play.google.com/store/apps/details?id=com.revanthapps.pocketunes)** (300+ installs, ★ 5.0).
+I've also shipped **5 personal apps to Google Play** end to end — architecture, CI, release and store listing — with **1,600+ installs** between them, and a sixth is under review. Highlights: **[Status Saver](https://play.google.com/store/apps/details?id=com.revanthapps.statussavernoads)** (1,200+ installs, ★ 4.5) and **[Pocket Tunes](https://play.google.com/store/apps/details?id=com.revanthapps.pocketunes)** (400+ installs, ★ 5.0).
 
 ### Key Expertise
 - 🏗️ Clean Architecture, MVI & MVVM — multi-module, feature-modular apps
@@ -48,14 +48,14 @@ I've also shipped **4 personal apps to Google Play** end to end — architecture
 - Own the **settings, products, expenses, and indirect-income features end to end** — UI,
   domain, data, and network — in a GST billing app used by **5L+ Indian businesses**.
   Also maintain notifications, thermal printing, and PDF generation flows.
-- Rebuilt **28 feature flows** from legacy XML in **Jetpack Compose** — settings, products and
-  variants, payments, expenses, the online store, profile, analytics and activity history — on a
+- Rebuilt **29 feature flows** from legacy XML in **Jetpack Compose** — settings, products and
+  variants, payments, expenses, the online store, profile, subscription, analytics and activity history — on a
   multi-module **MVI** architecture, each shipped behind a Remote Config flag for gradual rollout.
-- **Finished the migration:** deleted **16 legacy flows and feature flags** once each Compose
+- **Finished the migration:** deleted **17 legacy flows and feature flags** once each Compose
   flow was stable, so old and new code paths no longer ran side by side.
-- **Owned the Crashlytics fatal-crash backlog** — reproduced and fixed **24 production crashes**,
-  cutting the crash rate **~60%** on the latest release: crash-free sessions **99.84% → 99.94%**
-  and crash-free users **99.56% → 99.84%**.
+- **Owned the Crashlytics fatal-crash backlog** — reproduced and fixed **31 production crashes**,
+  cutting the crash rate **~80%** on the latest releases: crash-free sessions **99.84% → 99.97%**
+  and crash-free users **99.55% → 99.88%**.
 - Introduced **Gradle convention plugins** via a `build-logic` module and centralized navigation
   arguments, cutting per-module build boilerplate by **~80%**; new feature modules now start
   with almost no build setup.
@@ -148,10 +148,12 @@ Solo-built and shipped from first commit to production release — architecture,
 
 | App | What it is | Installs | Rating |
 |---|---|---|---|
-| 📥 **[Status Saver](https://play.google.com/store/apps/details?id=com.revanthapps.statussavernoads)** | Save WhatsApp statuses with a built-in gallery — no ads, media stays on device, 25 languages | 1100+ | ★ 4.5 |
-| 🎵 **[Pocket Tunes](https://play.google.com/store/apps/details?id=com.revanthapps.pocketunes)** | Fully offline music player with playlists and a waveform ringtone trimmer — 17 modules, 18 languages | 350+ | ★ 5.0 |
+| 📥 **[Status Saver](https://play.google.com/store/apps/details?id=com.revanthapps.statussavernoads)** | Save WhatsApp statuses with a built-in gallery — no ads, media stays on device, 25 languages | 1,200+ | ★ 4.5 |
+| 🎵 **[Pocket Tunes](https://play.google.com/store/apps/details?id=com.revanthapps.pocketunes)** | Fully offline music player with playlists and a waveform ringtone trimmer — 17 modules, 18 languages | 400+ | ★ 5.0 |
 | 💰 **[ExpenseTrackr](https://play.google.com/store/apps/details?id=com.revanthdev.expensetrackr)** | Offline-first personal finance tracker — KMP/CMP for Android, iOS and Desktop | 70+ | — |
 | ⚔️ **[Dev Clash](https://play.google.com/store/apps/details?id=com.revanthdev.devclash)** | Compare two developers on GitHub, LeetCode and Codeforces data — KMP, Android + iOS | 10+ | — |
+| 🔔 **[NotiVault](https://play.google.com/store/apps/details?id=com.revanthapps.notivault)** | Notification history that keeps your own copy of every notification, even deleted messages — 15 modules, all on device | 10+ | — |
+| 🧩 **[Puzzle Box](https://play.google.com/store/apps/details?id=com.revanthapps.puzzlebox)** | 200+ offline games — puzzles, arcade, board and card classics, 2 players on 1 phone | Under review | — |
 
 [![All my apps on Google Play](https://img.shields.io/badge/All_my_apps_on-Google_Play-34A853?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/dev?id=5399113798198807031)
 
@@ -204,7 +206,7 @@ I write about Android engineering and Kotlin Multiplatform on [Medium](https://m
 ![CMP](https://img.shields.io/badge/Compose_Multiplatform-4285F4?style=flat&logo=jetpackcompose&logoColor=white)
 ![Material Design](https://img.shields.io/badge/Material_Design_3-757575?style=flat&logo=materialdesign&logoColor=white)
 
-- **Android** — production apps at Swipe, Mifos, and MobileByteSensei, plus 4 personal apps on Google Play
+- **Android** — production apps at Swipe, Mifos, and MobileByteSensei, plus 5 personal apps on Google Play
 - **KMP + CMP** — 20+ module migrations (Android → KMP), 8 KMP products at MobileByteSensei, ExpenseTrackr and Dev Clash on Google Play
 - **Cross-platform targets** — Android, iOS, Desktop
 
@@ -246,7 +248,7 @@ I write about Android engineering and Kotlin Multiplatform on [Medium](https://m
 
 ## 🏆 Achievements
 
-- 📱 **4 apps published on Google Play** — solo-built, 850+ installs; Status Saver ★ 4.3, Pocket Tunes ★ 5.0
+- 📱 **5 apps published on Google Play** — solo-built, 1,600+ installs; Status Saver ★ 4.5, Pocket Tunes ★ 5.0; a sixth under review
 - 👨‍🏫 **C4GT 2026 Mentor** — mentor for the Mifos Pay project under Code for GovTech 2026
 - 🎓 **Selected for Mifos Summer of Code 2025** — competitive global open-source program, $2,500 stipend
 - 🤖 **Claude for Open Source** — selected by Anthropic for six months of Claude Max (20×) access for open-source work
