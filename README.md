@@ -153,14 +153,9 @@ Solo-built and shipped from first commit to production release — architecture,
 | 💰 **[ExpenseTrackr](https://play.google.com/store/apps/details?id=com.revanthdev.expensetrackr)** | Offline-first personal finance tracker — KMP/CMP for Android, iOS and Desktop | 70+ | — |
 | ⚔️ **[Dev Clash](https://play.google.com/store/apps/details?id=com.revanthdev.devclash)** | Compare two developers on GitHub, LeetCode and Codeforces data — KMP, Android + iOS | 10+ | — |
 | 🔔 **[NotiVault](https://play.google.com/store/apps/details?id=com.revanthapps.notivault)** | Notification history that keeps your own copy of every notification, even deleted messages — 15 modules, all on device | 10+ | — |
-| 🧩 **[Puzzle Box](https://play.google.com/store/apps/details?id=com.revanthapps.puzzlebox)** | 200+ offline games — puzzles, arcade, board and card classics, 2 players on 1 phone | Under review | — |
+| 🧩 **[Puzzle Box](https://play.google.com/store/apps/details?id=com.revanthapps.puzzlebox)** | 200+ offline games — puzzles, arcade, board and card classics, 2 players on 1 phone | 10+ | — |
 
 [![All my apps on Google Play](https://img.shields.io/badge/All_my_apps_on-Google_Play-34A853?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/dev?id=5399113798198807031)
-
-### 💰 Featured: [ExpenseTrackr](https://play.google.com/store/apps/details?id=com.revanthdev.expensetrackr) — Offline-First Personal Finance Tracker
-
-[![Get it on Google Play](https://img.shields.io/badge/Get_it_on-Google_Play-34A853?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.revanthdev.expensetrackr)
-[![Source Code](https://img.shields.io/badge/Source-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/revanthkumarJ/ExpenseTrackr)
 
 **One Kotlin codebase → Android, iOS, and Desktop.**
 
